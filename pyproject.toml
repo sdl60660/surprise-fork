@@ -1,6 +1,9 @@
 [project]
 name = "scikit-surprise"
-authors = [{ name = "Nicolas Hug", email = "contact@nicolas-hug.com" }]
+authors = [
+{ name = "Nicolas Hug", email = "contact@nicolas-hug.com" }, # original repo author, with some additional updates by @mhdthariq
+{ name = "Sam Learner", email = "learnersd@gmail.com" }, # just publishing this forked package, mainly for my own use
+]
 description = "An easy-to-use library for recommender systems."
 requires-python = ">=3.11"
 keywords = ["recommender", "recommendation system"]
